@@ -1,29 +1,48 @@
 :root {
     --bgColor: rgb(20 20 20);
+    --sidebarBG: #202020;
+    --bannerBG: #3e3e3e;
 }
 
 body {
+    margin: 0;
     background-color: var(--bgColor);
     color: lightgrey
 }
 
 #pageWrapper {
+    position: absolute;
+    width: 100%;
+    height: 100%;
     display: grid;
-    grid-template-columns: 100px 1fr 100px;
+    grid-template-columns: 150px 1fr 50px;
+    grid-template-rows: 100px 1fr;
     grid-template-areas: 
         "B B B"
         "L C R"
     ;
 }
 
+#content {
+    display: flex;
+    flex-direction: column;
+    grid-area: C;
+    padding: 0 10px; /* 10px padding left and right*/
+} 
+
+iframe {
+    height: 100%;
+    width: 100%;    
+}
+
 #banner {
     grid-area: B;
-    margin-bottom: 10px;
+    background-color: var(--bannerBG);
+    border: 5px solid #4e4e5e;
 }
 
 #banner img {
-    width: 100%;
-    max-width: 400px;
+    height: 100%;
     display: block;
     margin: auto;
 }
@@ -33,11 +52,18 @@ body {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    background-color: var(--sidebarBG);
+    padding: 10px;    
 }
 
 a {
     color: inherit;
     text-decoration: none;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
 }
 
 .button {
@@ -47,19 +73,15 @@ a {
     align-content: center;
     border-radius: 10px;
     margin: 0;
+    box-sizing: border-box;
 }
 
 .button:hover {
-    background-color: lightgrey;
     color: var(--bgColor);
+    background-color: #fbd2a2;
+    border: 3px solid #f79256;
 }
-
 
 #rightSidebar {
     grid-area: R;
 }
-
-#content {
-    grid-area: C;
-    padding: 0 10px; /* 10px padding left and right*/
-} 

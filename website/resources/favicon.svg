@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   viewBox="0 0 1000 1000"
+   fill="none"
+   stroke="none"
+   stroke-linecap="square"
+   stroke-miterlimit="10"
+   id="svg32"
+   sodipodi:docname="Programming Club Logo - Icon.svg"
+   inkscape:export-filename="Programming Club Logo - Dark Square.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   width="1000"
+   height="1000"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs32">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath67">
+      <path
+         fill="#000000"
+         fill-opacity="0"
+         d="M 145.80824,114.25028 296.3515,201.12433 296.3357,374.90378 145.77672,461.77783 -4.7665076,374.90378 -4.7507586,201.12433 Z"
+         fill-rule="evenodd"
+         id="path68"
+         style="display:inline;fill:#ff7b7b;fill-opacity:0.658354" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview32"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.2634295"
+     inkscape:cx="474.50214"
+     inkscape:cy="481.22986"
+     inkscape:window-width="3840"
+     inkscape:window-height="2054"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g68" />
+  <clipPath
+     id="p.0">
+    <path
+       d="M 0,0 H 960 V 540 H 0 Z"
+       clip-rule="nonzero"
+       id="path1" />
+  </clipPath>
+  <g
+     id="g68"
+     inkscape:label="graphics"
+     transform="matrix(0.99360801,0,0,0.99360801,23.06816,40.957342)">
+    <g
+       id="g35"
+       inkscape:label="Logo"
+       style="display:inline"
+       clip-path="url(#clipPath67)"
+       transform="matrix(2.8959808,0,0,2.8959808,57.787725,-372.08744)">
+      <path
+         fill="#f79256"
+         d="M 145.80824,114.25028 296.3515,201.12433 296.3357,374.90378 145.77672,461.77783 -4.7665076,374.90378 -4.7507586,201.12433 Z"
+         fill-rule="evenodd"
+         id="path3"
+         style="display:inline" />
+      <path
+         fill="#1d4e89"
+         d="M -236.0624,217.00783 205.00846,-39.49611 332.28405,179.30704 -108.78681,435.81098 Z"
+         fill-rule="evenodd"
+         id="path4" />
+      <path
+         stroke="#595959"
+         stroke-width="0.968504"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         d="M -236.0624,217.00783 205.00846,-39.49611 332.28405,179.30704 -108.78681,435.81098 Z"
+         fill-rule="evenodd"
+         id="path5" />
+      <path
+         fill="#7dcfb6"
+         d="M -105.1218,139.65175 366.56323,416.97455 285.52386,554.73831 -186.1612,277.41551 Z"
+         fill-rule="evenodd"
+         id="path6" />
+      <path
+         fill="#000000"
+         fill-opacity="0"
+         d="M 145.80824,114.25028 296.3515,201.12433 296.3357,374.90378 145.77672,461.77783 -4.7665076,374.90378 -4.7507586,201.12433 Z"
+         fill-rule="evenodd"
+         id="path7" />
+      <path
+         stroke="#ffffff"
+         stroke-width="23.2677"
+         stroke-linejoin="round"
+         stroke-linecap="butt"
+         d="M 145.80824,114.25028 296.3515,201.12433 296.3357,374.90378 145.77672,461.77783 -4.7665076,374.90378 -4.7507586,201.12433 Z"
+         fill-rule="evenodd"
+         id="path8" />
+      <path
+         fill="#ffffff"
+         d="m 91.21496,241.03912 c -1.180252,0 -2.996033,0.81398 -5.447327,2.44196 l -67.342575,46.31277 67.34271,46.31281 c 2.451302,1.68408 4.28978,2.52615 5.515427,2.52615 1.861175,0 3.495376,-0.87949 4.902595,-2.63843 1.407227,-1.77768 2.11084,-3.87344 2.110833,-6.28732 0,-1.90866 -0.378296,-3.48047 -1.134865,-4.71549 -0.741448,-1.23501 -2.247032,-2.63842 -4.516754,-4.21026 L 47.432098,289.79385 92.644912,258.80639 c 2.269714,-1.57183 3.775291,-2.97525 4.516739,-4.21025 0.756569,-1.23501 1.134857,-2.80684 1.134849,-4.71548 0,-2.41388 -0.703621,-4.49094 -2.110847,-6.23117 -1.407234,-1.74025 -3.064133,-2.61037 -4.970696,-2.61037 z"
+         fill-rule="evenodd"
+         id="path9" />
+      <path
+         fill="#ffffff"
+         d="m 169.17987,217.20909 c -1.6342,0 -3.06413,0.58943 -4.28978,1.76831 -0.86249,0.89818 -1.86116,2.8349 -2.99602,5.81015 l -44.87222,119.15016 c -1.08946,2.9191 -1.63419,5.13651 -1.63419,6.65219 0,2.13321 0.68849,4.04187 2.06546,5.72595 1.39209,1.68412 3.04143,2.52616 4.94799,2.52616 1.6796,0 3.10952,-0.58945 4.28978,-1.76831 0.90789,-0.8982 1.92926,-2.8349 3.06411,-5.81015 l 44.73604,-119.23436 c 1.08947,-2.91912 1.63419,-5.13652 1.63419,-6.65221 0,-2.13319 -0.68092,-4.02313 -2.04276,-5.6698 -1.36184,-1.66539 -2.99603,-2.49809 -4.9026,-2.49809 z"
+         fill-rule="evenodd"
+         id="path10"
+         sodipodi:nodetypes="scccscscccscs" />
+      <path
+         fill="#ffffff"
+         d="m 200.36588,241.03912 c -1.90656,0 -3.56346,0.87012 -4.97069,2.61037 -1.40721,1.74023 -2.11082,3.81729 -2.11082,6.23117 0,1.90864 0.37072,3.48047 1.11216,4.71548 0.75658,1.235 2.26973,2.63841 4.53946,4.21025 l 45.21291,30.98746 -45.21281,30.98746 c -2.26973,1.57184 -3.78287,2.97525 -4.53945,4.21026 -0.74144,1.23502 -1.11215,2.80683 -1.11215,4.71549 0,2.47 0.70361,4.57513 2.11085,6.31537 1.40723,1.74023 3.06412,2.61038 4.97069,2.61038 1.18025,0 2.99604,-0.84207 5.44733,-2.52616 l 67.34259,-46.3128 -67.34273,-46.31278 c -2.45129,-1.62797 -4.26708,-2.44195 -5.44734,-2.44195 z"
+         fill-rule="evenodd"
+         id="path11" />
+      <path
+         fill="#ffffff"
+         d="m -266.70273,86.91779 269.6693,-0.0315 0.031496,421.19684 -269.669296,0.0315 z"
+         fill-rule="evenodd"
+         id="path12" />
+      <path
+         fill="#ffffff"
+         d="M 58.550438,-146.3397 196.5032,85.43983 -165.51255,300.84141 -303.46529,69.06187 Z"
+         fill-rule="evenodd"
+         id="path13" />
+      <path
+         fill="#ffffff"
+         d="M 413.96228,308.40958 551.91504,540.18909 189.89929,755.5907 51.94653,523.81116 Z"
+         fill-rule="evenodd"
+         id="path14" />
+      <path
+         fill="#ffffff"
+         d="m 296.35434,114.25028 269.66928,-0.0315 0.0315,421.19687 -269.66928,0.0315 z"
+         fill-rule="evenodd"
+         id="path15" />
+      <path
+         fill="#ffffff"
+         d="M 16.418886,29.457184 159.75747,-199.04676 604.10397,79.882384 460.76537,308.38632 Z"
+         fill-rule="evenodd"
+         id="path16" />
+      <path
+         fill="#ffffff"
+         d="m -253.28397,529.36523 143.33858,-228.50394 356.8504,224.03152 -143.33858,228.5039 z"
+         fill-rule="evenodd"
+         id="path17" />
+    </g>
+  </g>
+</svg>
